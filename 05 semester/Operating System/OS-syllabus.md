@@ -1,0 +1,148 @@
+## Unit 1 – Introduction
+- [x] Generations of Operating Systems
+- [x] Concept of Operating Systems
+- [x] Types of Operating Systems
+- [x] OS Services
+- [x] System Calls
+- [x] OS Structure
+    - [x] Layered OS
+    - [x] Monolithic OS
+    - [x] Microkernel OS
+    - [x] Virtual Machine Concept
+- [ ] Case Study
+    - [ ] UNIX
+    - [ ] Windows
+
+## Unit 2 – Processes & Scheduling
+- [x] Processes
+    - [x] Definition
+    - [x] Process Relationships
+    - [x] Process States
+    - [x] State Transitions
+    - [x] Process Control Block (PCB)
+    - [x] Context Switching
+- [x] Threads
+    - [x] Definition
+    - [x] Thread States
+    - [x] Benefits of Threads
+    - [x] Types of Threads
+    - [x] Multithreading
+- [ ] Process Scheduling
+    - [x] Scheduling Foundations
+    - [x] Scheduling Objectives
+    - [x] Types of Schedulers
+    - [x] Scheduling Criteria
+    - [x] Scheduling Algorithms
+        - [x] FCFS
+        - [x] SJF
+        - [x] Round Robin (RR)
+        - [x] Pre-emptive Scheduling
+        - [x] Non-Pre-emptive Scheduling
+    - [ ] Multiprocessor Scheduling
+    - [ ] Real-Time Scheduling
+        - [ ] Rate Monotonic (RM)
+        - [ ] Earliest Deadline First (EDF)
+
+## Unit 3 – Inter-Process Communication
+- [x] Critical Section
+- [x] Race Conditions
+- [x] Mutual Exclusion
+- [ ] Hardware Solutions
+- [ ] Strict Alternation
+- [ ] Peterson's Solution
+- [ ] Producer–Consumer Problem
+- [ ] Semaphores
+- [ ] Event Counters
+- [ ] Monitors
+- [ ] Message Passing
+- [ ] Classical IPC Problems
+    - [ ] Readers–Writers Problem
+    - [ ] Dining Philosophers Problem
+
+## Unit 4 – Deadlocks
+- [x] Definition
+- [x] Necessary & Sufficient Conditions
+- [x] Deadlock Prevention
+- [x] Deadlock Avoidance
+    - [ ] Banker's Algorithm
+- [x] Deadlock Detection
+- [ ] Deadlock Recovery
+
+## Unit 5 – Memory Management
+- [x] Memory Management Basics
+- [ ] Logical vs Physical Address Space
+- [x] Contiguous Memory Allocation
+    - [x] Fixed Partitioning
+    - [x] Variable Partitioning
+    - [x] Internal Fragmentation
+    - [x] External Fragmentation
+    - [x] Compaction
+- [ ] Paging
+    - [x] Principle of Operation
+    - [x] Page Allocation
+    - [x] Hardware Support
+    - [ ] Protection & Sharing
+    - [ ] Disadvantages
+- [ ] Virtual Memory
+    - [ ] Basics
+    - [ ] Hardware & Control Structures
+    - [ ] Locality of Reference
+    - [ ] Page Fault
+    - [ ] Working Set
+    - [ ] Dirty Page / Dirty Bit
+    - [ ] Demand Paging
+- [ ] Page Replacement Algorithms
+    - [ ] Optimal
+    - [ ] FIFO
+    - [ ] Second Chance (SC)
+    - [ ] Not Recently Used (NRU)
+    - [ ] Least Recently Used (LRU)
+
+## Unit 6 – I/O, File & Disk Management
+- [ ] I/O Hardware
+    - [ ] I/O Devices
+    - [ ] Device Controllers
+    - [ ] Direct Memory Access (DMA)
+- [ ] I/O Software
+    - [ ] Interrupt Handlers
+    - [ ] Device Drivers
+    - [ ] Device-Independent I/O
+- [ ] Secondary Storage
+    - [ ] Disk Structure
+    - [ ] Disk Scheduling Algorithms
+- [ ] File Management
+    - [ ] File Concept
+    - [ ] Access Methods
+    - [ ] File Types
+    - [ ] File Operations
+    - [ ] Directory Structure
+    - [ ] File System Structure
+    - [ ] Allocation Methods
+        - [ ] Contiguous
+        - [ ] Linked
+        - [ ] Indexed
+    - [ ] Free Space Management
+        - [ ] Bit Vector
+        - [ ] Linked List
+        - [ ] Grouping
+    - [ ] Directory Implementation
+        - [ ] Linear List
+        - [ ] Hash Table
+    - [ ] Efficiency & Performance
+- [ ] Disk Management
+    - [ ] Disk Structure
+    - [ ] Disk Scheduling
+        - [ ] FCFS
+        - [ ] SSTF
+        - [ ] SCAN
+        - [ ] C-SCAN
+    - [ ] Disk Reliability
+    - [ ] Disk Formatting
+    - [ ] Boot Block
+    - [ ] Bad Blocks
+
+## Related files
+- [[OS-CA3-QNA]]
+- [[OS-Cheatsheet]]
+- [[OS-QB]]
+- [[Operating Systems Questions]]
