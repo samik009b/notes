@@ -38,71 +38,133 @@ tags:
       "order": 1
     },
     {
-      "id": "ef1orbih",
-      "title": "IIM ch 2",
-      "date": "2026-12-08",
+      "id": "ebhke2zl",
+      "title": "Materials Management",
+      "date": "2026-12-13",
       "task": true,
+      "note": "Try to cover atleast 80% of the syllabus",
       "color": "blue",
-      "done": true,
-      "completedAt": "2026-12-08",
-      "created": "2026-12-06",
+      "created": "2026-12-11",
       "order": 2
     },
     {
-      "id": "ed3n8vll",
-      "title": "IIM ch 4",
-      "date": "2026-12-08",
+      "id": "exskiq5c",
+      "title": "production planning",
+      "date": "2026-12-15",
       "task": true,
+      "note": "Take one focused session",
       "color": "blue",
-      "done": true,
-      "completedAt": "2026-12-08",
-      "created": "2026-12-06",
+      "created": "2026-12-11",
       "order": 3
     },
     {
-      "id": "eo1gnwaq",
-      "title": "Project Brainstorm 1",
-      "date": "2026-12-09",
+      "id": "eufj9e8p",
+      "title": "value analysis",
+      "date": "2026-12-14",
       "task": true,
-      "color": "yellow",
-      "created": "2026-12-06",
+      "note": "take 1 focused session",
+      "color": "blue",
+      "created": "2026-12-11",
       "order": 4
     },
     {
-      "id": "en6j3ouv",
-      "title": "Project Brainstorm 2",
-      "date": "2026-12-11",
+      "id": "efkfcwqp",
+      "title": "IMPORTANT: Operating System",
+      "date": "2026-12-12",
       "task": true,
-      "created": "2026-12-06",
+      "note": "Memory Management leftovers and IPC",
+      "done": true,
+      "completedAt": "2026-12-12",
+      "created": "2026-12-11",
       "order": 5
     },
     {
-      "id": "egjz0aze",
-      "title": "Project Brainstorm 3",
-      "date": "2026-12-13",
-      "task": true,
-      "created": "2026-12-06",
+      "id": "etfe3986",
+      "title": "Start preparation",
+      "date": "2027-01-20",
+      "note": "Refer to - After Exam Note",
+      "color": "blue",
+      "created": "2026-12-12",
       "order": 6
     },
     {
-      "id": "eczqywtd",
-      "title": "CD ch 4",
-      "date": "2026-12-08",
+      "id": "esbrrb30",
+      "title": "EVENING",
+      "date": "2026-12-13",
       "task": true,
-      "created": "2026-12-08",
+      "note": "Complete the leftover concepts in IPC",
+      "created": "2026-12-12",
       "order": 7
+    },
+    {
+      "id": "e7fdnh84",
+      "title": "OOPS revision",
+      "date": "2026-12-14",
+      "task": true,
+      "note": "Create flashcards and QP to test myself",
+      "created": "2026-12-12",
+      "order": 8
+    },
+    {
+      "id": "ehinjxxg",
+      "title": "AI revision",
+      "date": "2026-12-15",
+      "task": true,
+      "note": "Focus on last 2 chapters and explain them yourself",
+      "created": "2026-12-12",
+      "order": 9
+    },
+    {
+      "id": "e5w0jznk",
+      "title": "SE revision",
+      "date": "2026-12-16",
+      "task": true,
+      "note": "Revise SE with focus on 3rd chapter, create flashcard and QP to test myself",
+      "created": "2026-12-12",
+      "order": 10
+    },
+    {
+      "id": "ew38pe72",
+      "title": "IO/File/Memory management",
+      "date": "2026-12-16",
+      "endDate": "2026-12-17",
+      "color": "blue",
+      "created": "2026-12-12",
+      "order": 11
+    },
+    {
+      "id": "ebd22cq3",
+      "title": "OS revision",
+      "date": "2026-12-18",
+      "color": "blue",
+      "created": "2026-12-12",
+      "order": 12
+    },
+    {
+      "id": "ezpg8new",
+      "title": "CD revision",
+      "date": "2026-12-19",
+      "color": "blue",
+      "created": "2026-12-12",
+      "order": 13
+    },
+    {
+      "id": "etlolcxg",
+      "title": "MGMT revision",
+      "date": "2026-12-18",
+      "endDate": "2026-12-19",
+      "color": "blue",
+      "created": "2026-12-12",
+      "order": 14
     }
   ]
 }
 ```
 
 <div class="ac-after">SEMESTER REFERENCE</div>
-
 ## Examination information
 
-- Official routine:
-- Syllabus coverage:
-- Examination guidelines:
+- Official routine: 7 Jan 26 - 16 Jan 26
 
 ## Academic notices
 

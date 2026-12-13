@@ -1,6 +1,8 @@
 ---
 links: https://youtu.be/7xBcVtjmGwM
 subject: Software Engineeering
+Studied: false
+revised: 0
 Weightage:
 Comments:
 Links:

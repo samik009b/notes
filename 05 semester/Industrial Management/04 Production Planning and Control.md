@@ -1,15 +1,13 @@
 ---
 subject: Industrial Management
-Weightage:
+Studied: false
+revised: 0
+Weightage: LOW
 Comments:
 Links:
 ---
 
 # Production Planning & Control
-
-> [!info] Sources
-> O. P. Khanna and A. Sarup, *Industrial Engineering and Management*, pp. 2-2–2-4 (production systems), 7-1–7-5 and 7-25–7-46 (PPC and scheduling), and 4-31–4-35 (line balancing); MGMT-syllabus.md, Unit 4; MGMT-QB.md, A20–A25 and B35–B38. Critical-ratio scheduling, the worked scheduling examples and the bottleneck capacity formulas are supplementary. The QB provides no Unit 4 numerical data, so original practice examples are used.
-
 ## 4.1 Types of production
 Production is the transformation of inputs (materials, labour, capital, information and energy) into goods or services with greater utility. A production system comprises resources, processing activities, storage, inspection and outputs. Its design depends on product variety, volume, demand, process characteristics and flexibility requirements.
 

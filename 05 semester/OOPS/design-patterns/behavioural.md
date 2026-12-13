@@ -1,5 +1,7 @@
 ---
 subject: OOPS
+Studied: false
+revised: 0
 Weightage:
 Comments:
 Links:

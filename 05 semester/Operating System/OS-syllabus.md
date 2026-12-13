@@ -27,7 +27,7 @@
     - [x] Benefits of Threads
     - [x] Types of Threads
     - [x] Multithreading
-- [ ] Process Scheduling
+- [x] Process Scheduling
     - [x] Scheduling Foundations
     - [x] Scheduling Objectives
     - [x] Types of Schedulers
@@ -48,7 +48,7 @@
 - [x] Race Conditions
 - [x] Mutual Exclusion
 - [ ] Hardware Solutions
-- [ ] Strict Alternation
+- [x] Strict Alternation
 - [ ] Peterson's Solution
 - [ ] Producer–Consumer Problem
 - [ ] Semaphores
@@ -64,9 +64,9 @@
 - [x] Necessary & Sufficient Conditions
 - [x] Deadlock Prevention
 - [x] Deadlock Avoidance
-    - [ ] Banker's Algorithm
+    - [x] Banker's Algorithm
 - [x] Deadlock Detection
-- [ ] Deadlock Recovery
+- [x] Deadlock Recovery
 
 ## Unit 5 – Memory Management
 - [x] Memory Management Basics
@@ -77,26 +77,26 @@
     - [x] Internal Fragmentation
     - [x] External Fragmentation
     - [x] Compaction
-- [ ] Paging
+- [x] Paging
     - [x] Principle of Operation
     - [x] Page Allocation
     - [x] Hardware Support
-    - [ ] Protection & Sharing
-    - [ ] Disadvantages
-- [ ] Virtual Memory
-    - [ ] Basics
+    - [x] Protection & Sharing
+    - [x] Disadvantages
+- [x] Virtual Memory
+    - [x] Basics
     - [ ] Hardware & Control Structures
-    - [ ] Locality of Reference
-    - [ ] Page Fault
-    - [ ] Working Set
-    - [ ] Dirty Page / Dirty Bit
-    - [ ] Demand Paging
+    - [x] Locality of Reference
+    - [x] Page Fault
+    - [x] Working Set
+    - [x] Dirty Page / Dirty Bit
+    - [x] Demand Paging
 - [ ] Page Replacement Algorithms
-    - [ ] Optimal
-    - [ ] FIFO
+    - [x] Optimal
+    - [x] FIFO
     - [ ] Second Chance (SC)
     - [ ] Not Recently Used (NRU)
-    - [ ] Least Recently Used (LRU)
+    - [x] Least Recently Used (LRU)
 
 ## Unit 6 – I/O, File & Disk Management
 - [ ] I/O Hardware

@@ -5,6 +5,8 @@
 - [ ] Cousins of the Compiler
 
 ## Unit 2 – Lexical Analysis
+ [[02 Lexical Analysis]]
+
 - [x] Role of the Lexical Analyzer
 - [x] Tokens
 - [x] Patterns
@@ -19,6 +21,8 @@
 - [ ] Lexical Analyzer Generator (Lex)
 
 ## Unit 3 – Syntax Analysis
+[[03 Syntax Analysis]]
+
 - [x] Role of a Parser
 - [x] Context-Free Grammars (CFG)
 - [x] Writing a Grammar
@@ -35,6 +39,8 @@
 - [ ] Error Recovery Strategies
 
 ## Unit 4 – Syntax Directed Translation
+[[04 Syntax Directed Translation]]
+
 - [x] Syntax-Directed Definitions (SDD)
 - [x] Construction of Syntax Trees
 - [x] Bottom-Up Evaluation of S-Attributed Definitions
@@ -42,12 +48,15 @@
 - [x] Bottom-Up Evaluation of Inherited Attributes
 
 ## Unit 5 – Type Checking
+[[05 Type Checking]]
+
 - [x] Type Systems
 - [x] Specification of a Simple Type Checker
 - [ ] Equivalence of Type Expressions
 - [x] Type Conversions
 
 ## Unit 6 – Runtime Environments
+[[06 runtime Environments]]
 
 ### Source Language Issues
 - [x] Activation Trees
@@ -71,6 +80,8 @@
 - [x] Call by Name
 
 ## Unit 7 – Intermediate Code Generation
+[[07 Intermediate Code Generation]]
+
 - [x] Intermediate Languages
 - [ ] Graphical Representation
 - [x] Three-Address Code (TAC)
@@ -79,30 +90,22 @@
 	- [x] Indirect Triples
 
 ## Unit 8 – Code Optimization
+[[08 Code Optimization]]
+
 - [x] Introduction
-- [ ] Basic Blocks
-- [ ] Flow Graphs
-- [ ] Transformation of Basic Blocks
-- [ ] DAG Representation of Basic Blocks
+- [x] Basic Blocks
+- [x] Flow Graphs
+- [x] Transformation of Basic Blocks
+- [x] DAG Representation of Basic Blocks
 - [x] Sources of Optimization
 - [x] Loops in Flow Graphs
 - [x] Peephole Optimization
 
 ## Unit 9 – Code Generation
+[[08 Code Optimization]]
+
 - [x] Issues in Code Generator Design
 - [x] Simple Code Generator
 - [x] Register Allocation
 - [x] Register Assignment
 
-## Related files
-- [[02 Lexical Analysis]]
-- [[03 Syntax Analysis]]
-- [[04 Syntax Directed Translation]]
-- [[05 Type Checking]]
-- [[06 runtime Environments]]
-- [[07 Intermediate Code Generation]]
-- [[08 Code Optimization]]
-- [[09 Code Generation]]
-- [[CD-CA3-QNA]]
-- [[CD-QB]]
-- [[Practice Set]]

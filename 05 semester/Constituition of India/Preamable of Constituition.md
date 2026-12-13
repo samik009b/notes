@@ -1,10 +1,14 @@
 ---
 subject: Constituition of India
+Studied: false
+revised: 0
 Weightage:
 Comments:
 Links:
 ---
 
+> [!note] Assignment
+> Write an article **within 500 words** on the **'Significance of the Preamble to the Constitution of India'**.
 ## Introduction
 The Preamble to the Constitution of India is more than an introductory statement; it represents the fundamental philosophy, values, and aspirations of the Indian Constitution. Adopted by the Constituent Assembly on 26 November 1949, it establishes the vision and objectives that guide the functioning of the Indian state. The Preamble begins with the words “We, the People of India,” emphasizing that the ultimate source of constitutional authority is the people themselves.
 ## Nature of the Indian State

@@ -1,6 +1,8 @@
 ---
 subject: Industrial Management
-weightage: MEDIUM
+Studied: false
+revised: 0
+weightage: HIGH
 comments: Focus on the numericals on CPM and PERT. Draw networks. Network crashing has no yet covered in exams.
 Links:
 ---

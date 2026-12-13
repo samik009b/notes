@@ -59,7 +59,7 @@ Outside its package, a subclass accesses protected instance members through itse
 
 Object identity means two references denote the same object. Object equality means two objects are considered logically equivalent.
 
-`==` compares primitive values or reference identity. `equals()` compares logical equality when a class overrides it; the default `Object.equals()` compares identity.
+`==` compares primitive values or reference identity. `equals( )` compares logical equality when a class overrides it; the default `Object.equals()` compares identity.
 
 ```java
 String a = new String("Java");

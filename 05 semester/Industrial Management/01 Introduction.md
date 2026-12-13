@@ -1,7 +1,9 @@
 ---
 subject: Industrial Management
-Weightage:
-Comments:
+Studied: false
+revised: 0
+Weightage: HIGH
+Comments: Highly theoritical chapter
 Links:
 ---
 

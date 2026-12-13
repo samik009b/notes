@@ -1,5 +1,7 @@
 ---
 subject: Artificial Intelligence
+Studied: false
+revised: 0
 weightage: MEDIUM
 Comments:
 Links: https://youtu.be/CWzpomtLqqs

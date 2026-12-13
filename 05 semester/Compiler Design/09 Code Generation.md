@@ -1,15 +1,19 @@
 ---
 subject: Compiler Design
-Weightage:
-Comments:
+Studied: true
+revised: 0
+Weightage: VERY LOW
+Comments: No direct questions or PYQs from old / new
 Links:
 ---
 
 # Code Generation
-**A code generator is a compiler that translates the intermediate representation of the source program into the target program.** In other words, a code generator translates an abstract syntax tree into machine-dependent executable code. The process of generating machine-dependent output from an abstract syntax tree involves two steps: one for constructing the abstract syntax tree and another for generating its corresponding machine code.
+**A code generator is part of a compiler that translates the intermediate representation of the source program into the target program.** In other words, a code generator translates an abstract syntax tree into machine-dependent executable code. 
+The process of generating machine-dependent output from an abstract syntax tree involves two steps: 
+1. One for constructing the abstract syntax tree
+2. Another for generating its corresponding machine code.
 ## 9.1 Issues in Code Generator Design
-## Issues in Code Generation
-Code generation is the final phase of a compiler in which the intermediate representation (IR) of a source program is converted into equivalent target code, such as assembly language or machine code.
+Code generation is the final phase of a compiler in which the intermediate representation (IR, *e.g. TAC*) of a source program is converted into equivalent target code, such as assembly language or machine code.
 
 The following are the major issues involved in code generation:
 #### Input to the Code Generator
@@ -49,14 +53,14 @@ Definition: A simple code generator is a component of a compiler that converts i
 #### Working:
 A simple code generator takes three-address instructions as input and generates equivalent machine instructions. It uses registers to store intermediate results and maintains information about which values are currently available in registers.
 #### Main Functions:
-1. Register Allocation: Assigns registers to variables and temporary values.
-2. Instruction Selection: Selects suitable machine instructions for each operation.
-3. Register Management: Keeps track of the values stored in different registers
-4. Code Generation: Converts intermediate instructions into target instructions.
-5. Memory Management: Stores values in memory when registers are unavailable.
+1. **Register Allocation:** Assigns registers to variables and temporary values.
+2. **Instruction Selection:** Selects suitable machine instructions for each operation.
+3. **Register Management:** Keeps track of the values stored in different registers
+4. **Code Generation:** Converts intermediate instructions into target instructions.
+5. **Memory Management:** Stores values in memory when registers are unavailable.
 #### Data Structures Used:
-1. Register Descriptor: Keeps track of which variables are currently stored in each CPU register.
-2. Address Descriptor: Keeps track of the memory locations or registers where the current value of a variable is available.
+1. **Register Descriptor:** Keeps track of which variables are currently stored in each CPU register.
+2. **Address Descriptor:** Keeps track of the memory locations or registers where the current value of a variable is available.
 #### Example:
 Consider the three-address statement:
 ```
@@ -70,11 +74,11 @@ MOV R1, a
 ```
 A simple code generator uses register and address descriptors to generate target instructions while minimizing unnecessary memory operations and register usage.
 ## 9.3 Register Allocation
-Definition: Register allocation is the process of deciding which variables and temporary values should be stored in CPU registers during program execution.
+ Register allocation is the process of deciding which variables and temporary values should be stored in CPU registers during program execution.
 #### Key Points:
 1. It assigns variables to available CPU registers.
 2. It tries to minimize memory access by keeping frequently used values in registers.
-3. If registers are insufficient, some values are stored in memory. This is called spilling.
+3. If registers are insufficient, some values are stored in memory. This is called **spilling**.
 4. It improves program execution speed and reduces memory operations.
 ## 9.4 Register Assignment
 Register assignment is the process of selecting a specific CPU register for each variable or temporary value after register allocation.
@@ -93,14 +97,4 @@ Register assignment is the process of selecting a specific CPU register for each
 >
 
 ## Related files
-- [[02 Lexical Analysis]]
-- [[03 Syntax Analysis]]
-- [[04 Syntax Directed Translation]]
-- [[05 Type Checking]]
-- [[06 runtime Environments]]
-- [[07 Intermediate Code Generation]]
-- [[08 Code Optimization]]
-- [[CD syllabus]]
-- [[CD-CA3-QNA]]
-- [[CD-QB]]
-- [[Practice Set]]
+[[02 Lexical Analysis]] [[03 Syntax Analysis]] [[04 Syntax Directed Translation]] [[05 Type Checking]] [[06 runtime Environments]] [[07 Intermediate Code Generation]] [[08 Code Optimization]]

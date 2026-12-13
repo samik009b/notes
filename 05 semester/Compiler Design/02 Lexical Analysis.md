@@ -1,5 +1,7 @@
 ---
 subject: Compiler Design
+Studied: false
+revised: 0
 Weightage:
 Comments:
 Links:

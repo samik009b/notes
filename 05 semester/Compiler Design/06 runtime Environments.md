@@ -1,7 +1,9 @@
 ---
 subject: Compiler Design
+Studied: true
+revised: 0
 Weightage: VERY LOW
-Comments:
+Comments: FOcus on Activation tree, Storage allocation and parameter passing
 Links:
 ---
 
@@ -59,10 +61,7 @@ The value of the actual parameter is copied into the formal parameter. Changes i
 ### 6.5.3 Call By Copy-Restore
 Values are copied to the formal parameters during the call and copied back to the actual parameters when the function returns.
 ### 6.5.4 Call By Name
-Actual parameters are substituted for formal parameters in the function body and evaluated only when needed. This mechanism is mainly theoretical and not supported in most modern languages. This concept is mainly theoretical and is not directly supported in modern programming languages like C++. Therefore, no direct implementation is provided.
-We can simulate Call by Name behavior using macros (approximation).
-- Macro directly substitutes x and y
-- No parameter passing -> behaves like call by name
+Actual parameters are substituted for formal parameters in the function body and evaluated only when needed. This concept is mainly theoretical and is not directly supported in modern programming languages like C++. Therefore, no direct implementation is provided.
 ### 6.5.5 Advantages
 - Improves portability by providing an abstraction layer between the compiled program and the operating system.
 - Manages system resources such as memory and CPU efficiently.

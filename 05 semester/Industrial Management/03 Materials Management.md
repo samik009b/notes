@@ -1,15 +1,13 @@
 ---
 subject: Industrial Management
-Weightage:
+Studied: false
+revised: 0
+Weightage: HIGH
 Comments:
 Links:
 ---
 
 # Materials Management
-
-> [!info] Sources
-> O. P. Khanna and A. Sarup, *Industrial Engineering and Management*, chapters 23–25 (printed pp. 23-1–23-22, 24-1–24-15 and selected material-handling pages), and pp. 4-18–4-19 for storage space; MGMT-syllabus.md, Unit 3; MGMT-QB.md, A13–A19 and B24–B34. Stock-level conventions, selective inventory methods beyond ABC, finite-rate replenishment, two-bin control and modern MRP software are supplementary standard material.
-
 ## 3.1 Materials management
 **Materials management** is the integrated planning, procurement, receipt, storage, movement and control of materials required by an organization. It aims to ensure that the right materials of the right quality and quantity are available at the right time and place, from the right source, at an economical cost.
 
@@ -60,11 +58,6 @@ Purchasing or procurement is the function of obtaining required materials, suppl
 | Advantages | Bulk discounts, uniform specifications, better bargaining, specialist buyers, fewer duplicated efforts | Fast local decisions, flexible purchasing, better knowledge of local needs and suppliers |
 | Disadvantages | Possible delays, less sensitivity to local needs | Duplicate effort, weaker bargaining, inconsistent prices and standards |
 | Application | Common raw materials and bulk requirements across units | Urgent, specialized or geographically dispersed requirements |
-
-A hybrid system centralizes strategic and high-value purchases while delegating routine local purchases within authorization limits.
-
-The textbook describes two major buying techniques: obtaining quotations (including floating a limited enquiry to selected suppliers) and inviting tenders. Spot quotations suit urgent or small purchases. A limited or closed tender invites selected suppliers; an open tender invites any qualified supplier; a single tender is used for justified sole-source, proprietary or urgent requirements. Rate contracts fix agreed rates and terms for recurring requirements over a period, while orders are released as needed. Bulk purchasing may reduce price but increase holding cost; schedule purchasing staggers deliveries to match consumption.
-
 ### 3.2.3 Purchase procedure
 ```mermaid
 %%{init: {"flowchart": {"curve": "step"}}}%%

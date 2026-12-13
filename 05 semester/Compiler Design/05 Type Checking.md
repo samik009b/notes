@@ -1,7 +1,9 @@
 ---
 subject: Compiler Design
+Studied: false
+revised: 0
 Weightage: VERY LOW
-Comments:
+Comments: Theory based chaoter, no need to revise thoroughy. Only Type Checking definition and types found in old PYQ
 Links:
 ---
 

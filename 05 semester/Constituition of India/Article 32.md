@@ -1,5 +1,7 @@
 ---
 subject: Constituition of India
+Studied: false
+revised: 0
 Weightage:
 Comments:
 Links:

@@ -9,7 +9,7 @@ cssclasses:
 
 ## Academics
 
-- [[Dashboard|Simulator]] · [[02 Academic Calender|Academic Calendar]] · [[03 Syllabus Tables|Syllabus Tables]] · [[101-Preparation/Flashcards/Dashboard|Flashcards]]
+- [[600 Career Simulator/Dashboard|Simulator]] · [[02 Academic Calender|Academic Calendar]] · [[03 Syllabus Tables|Syllabus Tables]] · [[101 Preparation/Flashcards/Dashboard|Flashcards]]
 
 ## Semester 5
 
@@ -30,7 +30,7 @@ cssclasses:
 ### Constitution of India
 
 - **Syllabus:** —
-- **Chapters:** [[Article 32]] · [[Preamable of Constituition|Preamble]]
+- **Chapters:** [[Article 32]] · [[Preamable of Constituition|Preamble]] · [[Chief Election Commissioner]] · [[Provisions of Welfare Schemes of Women|Women Welfare Schemes]]
 - **Question Bank:** —
 - **Revision:** —
 
@@ -44,14 +44,14 @@ cssclasses:
 ### OOPS
 
 - **Syllabus:** [[OOPS-syllabys]]
-- **Chapters:** [[100-College/05 semester/OOPS/design-patterns/creational|Creational]] · [[100-College/05 semester/OOPS/design-patterns/structural|Structural]] · [[100-College/05 semester/OOPS/design-patterns/behavioural|Behavioural]]
+- **Chapters:** [[creational|Creational]] · [[structural|Structural]] · [[behavioural|Behavioural]]
 - **Question Bank:** [[OOPS-QB]] · [[OOPS-Questions]] · [[OOP-Answers]]
 - **Revision:** [[OOPS Cheatsheet]] · [[CA3-OOPS-QNA]]
 
 ### Operating System
 
 - **Syllabus:** [[OS-syllabus]]
-- **Chapters:** [[Dinosaur-OS.pdf|Textbook]]
+- **Chapters:** [[Unit 3 - Inter-Process Communication|Chapter 3]] [[Unit 5 - Memory Management|Chapter 5]] [[Unit 6 - IO File and Disk Management|Chapter 6]]
 - **Question Bank:** [[OS-QB]] · [[Operating Systems Questions]]
 - **Revision:** [[OS-Cheatsheet]] · [[OS-CA3-QNA]]
 

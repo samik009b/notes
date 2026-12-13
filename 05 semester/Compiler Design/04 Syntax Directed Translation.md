@@ -1,5 +1,7 @@
 ---
 subject: Compiler Design
+Studied: false
+revised: 0
 Weightage: MEDIUM
 Comments: L and S attributed SDT short notes. Syntax tree & DAG (dependency graph) is simple, focus on annotated parse tree.
 Links:

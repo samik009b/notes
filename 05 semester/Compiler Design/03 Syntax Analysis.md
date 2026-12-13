@@ -1,5 +1,7 @@
 ---
 subject: Compiler Design
+Studied: false
+revised: 0
 Weightage:
 Comments: Bottom up parsing is very important. Try to solve more questions about LR0, SLR1, LALR1, CLR1. String parsing hasn't yet appeared in previous year but chances are not zero.
 Links:
