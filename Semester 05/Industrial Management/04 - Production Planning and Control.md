@@ -1,5 +1,4 @@
 ---
-
 subject: Industrial Management
 Studied: false
 revised: 0
@@ -11,79 +10,77 @@ Links:
 > Check [[#Related files]]
 
 # Production Planning & Control
+
 ## 4.1 Types of production
-Production is the transformation of inputs (materials, labour, capital, information and energy) into goods or services with greater utility. A production system comprises resources, processing activities, storage, inspection and outputs. Its design depends on product variety, volume, demand, process characteristics and flexibility requirements.
+
+Production transforms inputs (materials, labour, capital, information and energy) into goods or services with greater utility. A production system includes resources, processing, storage, inspection and outputs. Its design depends on variety, volume, demand, process and flexibility.
 
 ```mermaid
 %%{init: {"flowchart": {"curve": "step"}}}%%
 flowchart TD
-    A[Production systems] --> B[Intermittent production]
-    A --> C[Continuous production]
-    A --> D[One-time project production]
-    B --> E[Job or job shop]
-    B --> F[Batch production]
-    C --> G[Mass or flow production]
-    C --> H[Process production]
+    A[Production systems] --> B[Intermittent]
+    A --> C[Continuous]
+    A --> D[One-time project]
+    B --> E[Job shop]
+    B --> F[Batch]
+    C --> G[Mass or flow]
+    C --> H[Process]
 ```
 
-This classification follows the textbook's distinction between intermittent and continuous production, with one-time large projects treated separately. Mass production may consist of discrete units, whereas process production commonly involves continuous transformation of materials.
-
 ### 4.1.1 Job production (job shop)
-Job shop production manufactures individual products or small quantities according to specific customer requirements. Different jobs may follow different processing routes through general-purpose machines grouped by function (process layout). It is generally a make-to-order system with high variety and low volume.
 
-Examples: custom machine tools, repair workshops, specialized dies, tailor-made furniture and custom engineering components. An open job shop accepts work for external customers, while a closed job shop mainly produces parts for internal requirements.
+Individual or small-quantity, customer-specific products use general-purpose machines grouped by function. Routes vary; typically make-to-order, high-variety and low-volume. Examples: repair shops, custom machine tools, dies, furniture and engineering components. Open shops accept external work; closed shops mainly serve internal needs.
 
-Advantages include flexibility, customization, effective use of general-purpose equipment and opportunity for skilled workers to perform varied tasks. Disadvantages include complex routing and scheduling, higher unit costs, frequent setups, longer throughput times and potentially high WIP due to waiting between operations.
+**Advantages:** Flexible, customized, varied skilled work and effective general-purpose equipment use. **Disadvantages:** Complex routing/scheduling, high unit cost, setups, long throughput and WIP waiting.
 
 ### 4.1.2 Batch production
-Identical products are manufactured in finite groups or lots. After completion of one batch, the equipment may be adjusted for another product. Batch production is suitable for moderate volume and variety, with recurring demand for several product types.
 
-Examples: garments, machine components, bakery products, medicines and different sizes of fasteners. It combines some economies of repetition with product flexibility, but setup time, batch-size decisions, inter-batch waiting and inventory remain important. Economic batch quantity balances setup and inventory holding costs (see [[03 - Materials Management#3.4.4 Replenishment model]]).
+Identical products are made in finite lots; equipment may be reset between batches. Suits moderate volume/variety and recurring demand, e.g. garments, medicines, bakery products and components. It combines repetition with flexibility, but setup time, batch size, waiting and inventory matter. Economic batch quantity balances setup and holding costs (see [[03 - Materials Management#3.4.4 Replenishment model]]).
 
 ### 4.1.3 Mass or flow production
-Mass production manufactures standardized discrete products in large quantities using a predetermined sequence of operations, specialized equipment and a product/line layout. The products flow from one workstation to the next at a planned rate.
 
-Examples: automobiles, televisions, refrigerators and standard consumer appliances. It offers high output, low unit cost, short processing times, consistent methods and simpler routing. Its disadvantages include high initial investment, low flexibility, repetitive work and vulnerability to disruptions at individual stations. Line balancing and reliable maintenance are especially important.
+Standardized discrete products are made in large quantities through a fixed sequence, specialized equipment and product/line layout. Examples: cars, televisions, refrigerators and appliances. It offers high output, low unit cost, short processing times and consistent methods, but needs high investment, has low flexibility and repetitive work, and is vulnerable to station disruption. Line balance and maintenance matter.
 
 ### 4.1.4 Continuous process production
-Materials undergo a continuous or nearly continuous sequence of physical or chemical transformations in dedicated, highly integrated equipment. Production often operates for long periods with few changes or stoppages.
 
-Examples: oil refining, chemical production, cement, power generation and paper manufacture. It provides high throughput, low handling cost and consistent output, but requires high capital investment, stable demand, specialized process control and planned maintenance. Shutdowns may be expensive; changing the product or process is relatively difficult.
+Materials undergo nearly continuous physical or chemical transformation in integrated equipment, e.g. refining, chemicals, cement, power and paper. It provides high throughput and consistent output with low handling, but requires high capital, stable demand and specialized control. Shutdowns are costly and changes difficult.
 
 ### 4.1.5 Project production
-A unique, large-scale product or facility is completed through a coordinated set of activities. In a fixed-position layout, the product remains at its site and labour, equipment and materials move to it.
 
-Examples: bridges, dams, shipbuilding, large construction projects and specialized plant installations. Each project has a defined scope and completion date; CPM/PERT, milestone planning and resource scheduling are appropriate. Projects allow extensive customization but involve complex coordination, uncertainty and high cost if delays occur.
+A unique product or facility is built through coordinated activities. In fixed-position layout it stays at the site while people, equipment and materials move. Examples: bridges, ships and plant installations. CPM/PERT, milestones and resource scheduling suit projects. Customization is high, but coordination, uncertainty and delay costs are significant.
 
 ### 4.1.6 Comparison of production systems
+
 | Factor | Job | Batch | Mass | Continuous process |
 |---|---|---|---|---|
-| Volume | Low | Medium | High | Very high |
-| Variety | High | Medium | Low | Very low |
+| Volume / variety | Low / high | Medium / medium | High / low | Very high / very low |
 | Layout | Process | Process/cellular | Product | Integrated process |
-| Equipment | General-purpose | General/special-purpose | Dedicated/specialized | Highly integrated |
-| Labour | Highly skilled | Mixed skills | Specialized repetitive work | Skilled process monitoring |
-| Flow | Variable, intermittent | Intermittent lots | Standardized line flow | Continuous |
-| Unit cost | High | Medium | Low at scale | Low at scale |
-| Flexibility | High | Moderate | Low | Very low |
-| PPC emphasis | Job routing, priorities | Batch size, setups | Line balancing, rate | Process continuity |
+| Equipment / labour | General-purpose; skilled | General and special; mixed | Specialized; repetitive | Integrated; process monitoring |
+| Flow | Variable | Intermittent lots | Standard line | Continuous |
+| Unit cost / flexibility | High / high | Medium / moderate | Low at scale / low | Low at scale / very low |
+| PPC emphasis | Routing and priorities | Lot size and setups | Line balance and rate | Process continuity |
 
----
+This classification follows the textbook's intermittent/continuous distinction; mass production can be discrete, while process production transforms materials continuously.
+
 ## 4.2 Production Planning and Control (PPC)
-**Production Planning and Control (PPC)** is the systematic planning, coordination, execution and monitoring of production activities to manufacture the required products in the right quantity and quality, at the required time and at economical cost, using available resources effectively.
-### 4.2.1 Need and importance of PPC
-- Ensures timely completion of orders and reliable delivery commitments.
-- Maintains a smooth production flow by coordinating materials, manpower, machines and tools.
-- Minimizes idle time, waiting, unnecessary movement, setup losses and WIP.
-- Improves capacity utilization and productivity through balanced loading and scheduling.
-- Reduces production costs, emergency purchases, overtime and excess inventory.
-- Detects deviations, shortages and bottlenecks early so corrective measures can be taken.
-- Coordinates production, purchasing, stores, maintenance, quality and sales departments.
-- Maintains required output and quality while providing management with progress information.
 
-PPC is particularly necessary when multiple products compete for common resources. Without it, local departments may appear productive while final orders remain incomplete because essential parts are unavailable.
+**Production Planning and Control (PPC)** plans, coordinates, executes and monitors production to make the required products, quantity and quality, on time and economically, using available resources effectively.
+
+### 4.2.1 Need and importance of PPC
+
+- Complete orders on time and make reliable delivery commitments.
+- Coordinate materials, people, machines and tools for smooth flow.
+- Reduce idle time, waiting, movement, setups and WIP.
+- Improve capacity use through balanced loading and schedules.
+- Reduce costs, emergency purchases, overtime and excess stock.
+- Detect deviations, shortages and bottlenecks early.
+- Coordinate production, purchasing, stores, maintenance, quality and sales.
+- Maintain output and quality while reporting progress.
+
+PPC matters when products compete for shared resources: a department can appear productive while orders remain incomplete because a required part is missing.
 
 ### 4.2.2 Functions and phases of PPC
+
 ```mermaid
 %%{init: {"flowchart": {"curve": "step"}}}%%
 flowchart TD
@@ -95,7 +92,7 @@ flowchart TD
     F --> G[Dispatching]
     G --> H[Production execution]
     H --> I[Progress reporting and inspection]
-    I --> J{Deviation from plan?}
+    I --> J{Deviation?}
     J -->|Yes| K[Expediting or replanning]
     K --> E
     J -->|No| L[Continue or close order]
@@ -105,103 +102,99 @@ flowchart TD
 
 | Function | Explanation |
 |---|---|
-| Forecasting | Estimate future demand to plan output, inventory and capacity. |
-| Order writing | Authorize and define the work required, specifying product, quantity and delivery. |
-| Product design and process planning | Establish specifications, materials, operations, machines, tools and standard times. |
-| Routing | Determine the sequence and work centres through which each job must pass. |
-| Materials control | Ensure required materials are available in correct quantities and at required times. |
-| Tool control | Plan tools, jigs, fixtures and gauges required by operations. |
-| Loading | Assign work to machines, workers or departments according to available capacity. |
-| Scheduling | Establish start and finish times and sequence jobs on resources. |
+| Forecasting | Estimate demand for output, inventory and capacity. |
+| Order writing | Authorize and define product, quantity and due date. |
+| Design/process planning | Set specifications, materials, operations, equipment and times. |
+| Routing | Choose operation sequence and work centres. |
+| Materials/tool control | Ensure materials, tools, jigs, fixtures and gauges are available. |
+| Loading | Assign work against capacity. |
+| Scheduling | Set job sequence and start/finish times. |
 
-**Action phase — Dispatching:** release work to the shop floor according to the plan. Issue work orders, drawings, route sheets, material requisitions and tool instructions; authorize the start of operations and coordinate movement of materials and jobs.
+**Action phase — dispatching:** Release work to the shop floor; issue orders, drawings, route sheets, material/tool requisitions and authorize operations.
 
-**Control phase:**
-- Progress reporting / follow-up: collect actual quantities, timings and status; compare them with planned targets.
-- Expediting: remove obstacles causing delays, such as missing material, breakdowns or overdue operations.
-- Inspection: verify conformity to quality requirements; report rejected or rework quantities.
-- Corrective action and replanning: adjust resources, priorities, routes or schedules when deviations cannot be corrected within the original plan.
+Prior planning also includes product/process design and order writing, while routing selects work centres and operation sequence.
 
-The control phase closes the feedback loop. It is not limited to inspection of finished products; it continuously evaluates production against quantity, time, cost and quality requirements.
+**Control phase:** Follow up actual progress against plan; expedite obstacles such as shortages or breakdowns; inspect quality; take corrective action or replan when deviations persist. This feedback loop covers time, quantity, cost and quality—not just final inspection.
 
 ### 4.2.3 Routing, loading, scheduling and dispatching
+
 | Function | Key question | Output |
 |---|---|---|
-| Routing | Which operations and path? | Route sheet |
-| Loading | Which machine or worker, and how much work? | Load plan |
-| Scheduling | When and in what order? | Timetable / schedule |
-| Dispatching | When should the authorized job actually start? | Released job order |
-| Follow-up | Is work proceeding as planned? | Progress and exception reports |
+| Routing | Which path and operations? | Route sheet |
+| Loading | Which resource and how much work? | Load plan |
+| Scheduling | When and in what order? | Timetable |
+| Dispatching | When may the authorized job start? | Released job order |
+| Follow-up | Is work on plan? | Progress/exception report |
 
-For example, a shaft may require cutting → turning → drilling → grinding → inspection. Routing defines this sequence; loading assigns a particular machine; scheduling sets start and finish times; dispatching issues the instructions and materials; follow-up verifies completion.
+For a shaft, cutting → turning → drilling → grinding → inspection is the route; loading assigns a machine, scheduling sets times, dispatching issues work/materials, and follow-up checks completion.
 
 ### 4.2.4 Forms and records used in PPC
-| Form | Typical contents and use |
+
+| Form | Use |
 |---|---|
-| Bill of materials | Parts, quantities and material specifications; basis for material planning. |
-| Production / work order | Product, job number, quantity, due date and authorization. |
-| Route sheet | Operation sequence, machines, tools, setup and operation times. |
-| Operation / instruction sheet | Detailed method, settings and quality requirements. |
-| Material requisition | Authorizes issue of specified quantities to a job. |
-| Tool requisition | Authorizes issue of tools, fixtures and gauges. |
-| Load analysis sheet | Workload assigned to each department or machine in hours/days. |
-| Master schedule | Overall product quantities and completion periods. |
-| Job card / time ticket | Actual work performed and time spent by worker or machine. |
-| Move order | Authorizes transfer of materials or partly completed work to the next operation. |
+| Bill of materials | Parts, quantities and specifications for material planning. |
+| Production/work order | Product, job, quantity, due date and authorization. |
+| Route sheet | Operation sequence, machines, tools and times. |
+| Operation/instruction sheet | Method, settings and quality requirements. |
+| Material/tool requisition | Authorizes issue to job. |
+| Load analysis | Work assigned to machine/department in hours or days. |
+| Master schedule | Overall quantities and completion periods. |
+| Job card/time ticket | Work performed and actual time. |
+| Move order | Transfer of material/WIP to next operation. |
 | Inspection report | Accepted, rejected and rework quantities. |
-| Progress report / Gantt chart | Actual versus planned completion, delay and resource status. |
+| Progress report/Gantt chart | Planned versus actual completion and delays. |
 
 ### 4.2.5 General PPC approach for different production types
-| Production system | PPC approach |
+
+| System | PPC approach |
 |---|---|
-| Job shop | Plan each order separately; detailed routing, finite-capacity loading, priority-based dispatching and close follow-up. |
-| Batch | Plan batch quantity and release dates; coordinate material availability and minimize setup/changeover losses. |
-| Mass | Standardize routing; balance assembly stations, schedule the production rate, maintain buffers where necessary and coordinate component supply. |
-| Continuous process | Forecast stable demand; maintain continuous material/feed supply, monitor process parameters and schedule shutdowns. |
-| Project | Break down project into activities; identify dependencies and milestones; use CPM/PERT and resource planning. |
+| Job shop | Plan orders separately; detailed routing, capacity loading, priorities and close follow-up. |
+| Batch | Plan lot sizes and release dates; coordinate materials and reduce setups. |
+| Mass | Standard routes, line balancing, rate scheduling and component supply. |
+| Continuous | Stable forecasts, continuous feed, process monitoring and planned shutdowns. |
+| Project | Break into activities; plan dependencies, milestones and resources using CPM/PERT. |
 
----
 ## 4.3 Scheduling
-**Scheduling** is the assignment of planned starting and finishing times to jobs and operations, with a defined sequence and allocation of available resources. It translates the production plan into an executable timetable.
 
-Inputs include orders and due dates, routing, operation and setup times, available capacity, material availability and job priorities. A feasible schedule must not assign overlapping work to a single-capacity machine or violate operation precedence.
+**Scheduling** assigns start/finish times, sequence and resources to planned jobs and operations. Inputs include orders/due dates, routes, operation/setup times, capacity, material and priorities. A feasible schedule respects precedence and does not overlap jobs on a single-capacity machine.
 
 ### 4.3.1 Importance for productivity and utilization
-Scheduling reduces machine and labour idle time, waiting, unnecessary changeovers and order delays. It balances workloads, improves on-time delivery, establishes realistic completion dates and enables early detection of overloads. It supports higher productivity and effective capacity utilization, but maximizing utilization at every station can cause excess WIP and long queues if downstream capacity is limited.
 
-$$\text{Utilization}=\frac{\text{Actual operating time}}{\text{Available time}}\times100\%$$
+Scheduling reduces idle time, queues, changeovers and lateness; balances workloads, improves delivery and exposes overloads. Maximizing every station's utilization can create excess WIP if downstream capacity is constrained.
 
-$$\text{Productivity}=\frac{\text{Output}}{\text{Input}}$$
+$$\text{Utilization}=\frac{\text{Actual operating time}}{\text{Available time}}\times100\%,\qquad \text{Productivity}=\frac{\text{Output}}{\text{Input}}$$
 
-Utilization measures the extent to which capacity is used; productivity measures output per unit input. A busy machine producing unnecessary inventory is not necessarily improving overall productivity.
+Utilization measures capacity use; productivity measures output per input. A busy machine producing unnecessary stock may not improve system productivity. Scheduling also sets realistic completion dates and enables early overload detection.
 
 ### 4.3.2 Scheduling methods
-- **Master production scheduling (MPS):** specifies finished product quantities and completion periods, based on forecasts, orders and capacity; a key input to MRP.
-- **Perpetual scheduling:** maintains a continually updated aggregate load schedule for each department or machine, often using a load analysis sheet and Gantt load chart.
-- **Order scheduling:** specifies detailed operations, starting and finishing times for each order; may use forward or backward scheduling.
-- **Forward scheduling:** start at the earliest available time and determine earliest feasible completion.
-- **Backward scheduling:** start from the due date and schedule operations backwards to determine latest required start dates. This reduces unnecessary early production but may reveal infeasible dates.
 
-Priority rules for competing jobs include FCFS (first come, first served), SPT (shortest processing time), EDD (earliest due date) and CR (critical ratio). FCFS is simple, SPT tends to reduce mean flow time, EDD minimizes maximum lateness in the basic single-machine setting, and CR balances due-date urgency against remaining work. No single rule is best under all objectives and constraints.
+- **Master production schedule (MPS):** finished-product quantities and periods, based on demand and capacity; input to MRP.
+- **Perpetual scheduling:** continuously updated aggregate loads by department or machine, often shown in a Gantt load chart.
+- **Order scheduling:** detailed operation times for each order; may be forward or backward.
+- **Forward:** schedule from earliest available time to find earliest completion.
+- **Backward:** schedule from due date to find latest starts; avoids unnecessary early production but may expose infeasible dates.
+
+Priority rules include FCFS (first come), SPT (shortest processing), EDD (earliest due date) and CR (critical ratio). SPT tends to reduce mean flow time; EDD minimizes maximum lateness in the basic single-machine setting; CR compares urgency with remaining work. No rule is best for every objective.
 
 ### 4.3.3 Critical ratio scheduling
-**Critical ratio (CR)** is a dynamic priority index comparing the time remaining until an order is due with the remaining processing time required to complete it.
+
+**Critical ratio (CR)** compares time until due with remaining processing time:
 
 $$\boxed{CR=\frac{\text{Due date}-\text{Current date}}{\text{Remaining processing time}}}$$
 
-Use the same time units in numerator and denominator. Remaining processing time must be positive; completed jobs are excluded. Where appropriate, remaining work can include estimated setup, movement or other required time, but use the convention stated in the question.
+Use matching time units and positive remaining time; exclude completed jobs. Include setup/movement only as directed by the problem.
 
 | CR | Interpretation |
 |---|---|
-| $CR<0$ | Due date has passed; order is already overdue. |
-| $CR=0$ | Due now, but work remains. |
-| $0<CR<1$ | Insufficient time to finish at the current work estimate; behind schedule. |
-| $CR=1$ | Exactly enough time; no allowance for delay. |
-| $CR>1$ | More time available than work required; ahead of schedule in the CR sense. |
+| $CR<0$ | Overdue |
+| $CR=0$ | Due now with work remaining |
+| $0<CR<1$ | Behind schedule |
+| $CR=1$ | Exactly enough time |
+| $CR>1$ | Ahead of schedule in CR terms |
 
-Schedule the lowest CR first, subject to feasibility and operational constraints. Recalculate after completion of a job or whenever time remaining, job status or due dates change. A negative ratio is not a reason to discard a job; it signals lateness. CR is a heuristic, not proof of an optimal schedule.
+Prioritize the lowest CR, subject to feasibility, and recalculate as time or job status changes. Negative CR signals lateness, not a reason to discard the job; CR is a heuristic, not an optimality proof.
 
-> [!example]- Supplementary practice: Today is day 10. Jobs A, B, C and D have due dates 18, 13, 16 and 12, and remaining processing times 4, 6, 6 and 1 days respectively. Find the critical ratios and initial priority order.
+> [!example]- Supplementary: Today is day 10. Due dates A–D: 18, 13, 16, 12; remaining times: 4, 6, 6, 1 days. Find CR and priority.
 > | Job | Time until due | Remaining time | CR |
 > |---|---:|---:|---:|
 > | A | 8 | 4 | 2.00 |
@@ -209,47 +202,43 @@ Schedule the lowest CR first, subject to feasibility and operational constraints
 > | C | 6 | 6 | 1.00 |
 > | D | 2 | 1 | 2.00 |
 >
-> Priority: B → C → A/D (tie). If earliest due date is the tie-breaker, the initial ranking is **B → C → D → A**. B is behind schedule; C is exactly on schedule; A and D have spare time relative to their processing times.
->
-> If a single machine processes B first from day 10 to day 16, recompute all remaining ratios: A = $(18-16)/4=0.5$, C = $(16-16)/6=0$, D = $(12-16)/1=-4$. D now has highest priority. The dynamic sequence is therefore B → D → C → A (after D completes at day 17, C has CR $-1/6$ and A $1/4$). An initial priority list and a dynamically recalculated schedule need not be identical.
+> Initial order: B → C → A/D (tie); EDD tie-break gives B → C → D → A. If B runs first from day 10 to 16, recalculate: A .50, C 0, D −4, so D becomes most urgent. Dynamic scheduling can differ from initial ranking.
 
----
 ## 4.4 Gantt chart
-A **Gantt chart** is a time-scaled bar chart showing planned and/or actual work for jobs, activities, machines or departments. The horizontal axis represents time; the vertical axis lists activities or resources. A horizontal bar starts at the scheduled start time and ends at the scheduled finish time; its length represents duration.
+
+A **Gantt chart** is a time-scaled bar chart of planned/actual work by job, activity, machine or department. Time runs horizontally; activities/resources vertically; bars show start, finish and duration.
 
 ### 4.4.1 Format and types
-| Component                     | Meaning                                         |
-| ----------------------------- | ----------------------------------------------- |
-| Time axis                     | Hours, days, weeks or months                    |
-| Job/activity or resource axis | Tasks, orders, machines, workers or departments |
-| Planned bar                   | Scheduled start, finish and duration            |
-| Actual bar / progress shading | Actual start, finish or work accomplished       |
-| Status-date line              | Current date for comparing plan and progress    |
-| Legend                        | Defines symbols, colours, delays and milestones |
-### 4.4.2 Preparation method
-1. List all jobs, operations, resources and durations.
-2. Identify immediate predecessors, material availability and due dates.
-3. Choose a suitable time scale and list jobs or machines on the vertical axis.
-4. Assign each operation a feasible start time based on its predecessors and resource availability.
-5. Draw a bar from start to finish for every operation, avoiding machine conflicts.
-6. Mark actual progress or a status-date line; compare with the baseline and update when needed.
 
-Gantt charts are widely used because they are easy to prepare, understand and communicate, reveal overlapping operations, idle periods and workload, and allow planned progress to be compared with actual work. Basic bar charts become cumbersome for large dependency networks and do not automatically identify the critical path or account for resource conflicts; network analysis or scheduling software can complement them.
+| Component | Meaning |
+|---|---|
+| Time/activity axes | Time scale and listed jobs, resources or tasks. |
+| Planned bar | Scheduled start, finish and duration. |
+| Actual/progress bar | Actual start, finish or completion. |
+| Status-date line | Current point for comparison. |
+| Legend | Symbols for status, delay and milestones. |
+
+### 4.4.2 Preparation method
+
+1. List jobs/operations/resources and durations.
+2. Identify predecessors, material dates and due dates.
+3. Choose scale and list jobs/resources.
+4. Assign feasible starts using precedence and capacity.
+5. Draw bars without machine conflicts.
+6. Mark actual progress/status date and update against the baseline.
+
+Charts are easy to read and reveal overlap, idle time and workload, but large dependency networks and critical paths require network analysis or scheduling software; charts do not automatically resolve resource conflicts.
 
 ### 4.4.3 Scheduling using a Gantt chart
-> [!example]- Supplementary practice: Three jobs require processing first on M1 and then on M2. Processing times (days) are A: 3, 2; B: 2, 4; C: 4, 1. For the fixed sequence A → B → C on both machines, prepare a feasible Gantt schedule, find makespan and machine utilization.
-> Schedule M1 consecutively. On M2 each job starts only after its M1 operation finishes and M2 is free.
->
-> | Job | M1 start–finish | M2 start–finish |
+
+> [!example]- Supplementary: Jobs A, B, C use M1 then M2. Times: A 3,2; B 2,4; C 4,1 days. Fixed sequence A → B → C on both machines. Find schedule, makespan and utilization.
+> | Job | M1 | M2 |
 > |---|---|---|
 > | A | 0–3 | 3–5 |
 > | B | 3–5 | 5–9 |
 > | C | 5–9 | 9–10 |
 >
-> The horizontal time units below are days, and day 0 is the beginning of the first day. The arbitrary calendar dates are used only to render Mermaid's Gantt chart.
->
 > ```mermaid
-> %%{init: {"flowchart": {"curve": "step"}}}%%
 > gantt
 >     title Machine loading schedule
 >     dateFormat YYYY-MM-DD
@@ -265,15 +254,11 @@ Gantt charts are widely used because they are easy to prepare, understand and co
 >     C : c2, after b2, 1d
 > ```
 >
-> Gantt bars have no connecting flowchart arrows, so the step curve configuration applies only to the flowchart diagrams.
->
-> Makespan = latest completion time = **10 days**. M1 busy time = 9 days; M2 busy time = 7 days. Utilization over the 10-day schedule: M1 = $9/10\times100=90\%$, M2 = $7/10\times100=70\%$. M1 idle time = 1 day, M2 idle time = 3 days. The given job order is a feasible schedule; optimal sequencing is not assumed.
+> Makespan = 10 days. M1 busy 9 days, M2 busy 7; utilization is 90% and 70%. The given sequence is feasible; optimal sequencing is not assumed.
 
----
 ## 4.5 Bottlenecking
-A **bottleneck** is a resource or operation whose effective capacity limits the throughput of a production system relative to the required workload. In a serial line with one unit passing through each station, long-run maximum output cannot exceed the capacity of the slowest station.
 
-For a workstation with a processing time of $t$ minutes/unit and one continuously available machine, capacity = $60/t$ units/hour. With $m$ identical parallel machines, nominal capacity = $60m/t$. Effective capacity is lower when downtime, setups and yield losses are present.
+A **bottleneck** is a resource whose effective capacity limits system throughput relative to workload. In a serial line, output cannot exceed the slowest station's capacity. For one machine taking $t$ minutes/unit, nominal capacity is $60/t$ units/hour; for $m$ identical parallel machines, $60m/t$. Downtime, setup and defects reduce effective capacity.
 
 ```mermaid
 %%{init: {"flowchart": {"curve": "step"}}}%%
@@ -286,33 +271,30 @@ flowchart LR
 ```
 
 ### 4.5.1 Causes and effects
-Typical causes are unequal operation times, insufficient machines or skilled workers, breakdowns, long setup times, material shortages, rework and poor layouts or scheduling. Bottlenecks can move when product mix, staffing, demand or capacity changes.
 
-Effects include accumulation of WIP before the constrained resource, starvation of downstream operations, longer lead times, lower throughput, late deliveries, higher holding costs and emergency overtime. The constraint may be overloaded while other machines are idle, so overall capacity must be assessed at system level rather than by averaging machine capacities.
+Causes include unequal operation time, inadequate machines/staff, breakdowns, setups, shortages, rework and poor layout/scheduling. Constraints move as product mix, demand or capacity changes. Effects include queues before the constraint, downstream starvation, longer lead time, lower throughput, late delivery, higher holding costs and overtime. Assess total system capacity, not average machine capacity.
 
 ### 4.5.2 Reduction methods
-1. Identify the constraint using workload/capacity ratios, persistent queues, downtime and production records.
-2. Exploit available bottleneck capacity: reduce setups, interruptions, avoidable downtime and defective work; ensure materials, tools and operators are ready.
-3. Subordinate other operations to the constraint by releasing work at a sustainable rate and protecting the bottleneck against starvation with an appropriate buffer.
-4. Elevate bottleneck capacity by adding shifts, parallel machines, alternative routes, cross-training workers or outsourcing selected operations when economical.
-5. Rebalance the line by redistributing tasks within precedence and cycle-time constraints; redesign methods or layouts and maintain equipment preventively.
-6. Recalculate capacity and repeat the process because another resource may become the constraint.
 
-This sequence resembles the Theory of Constraints (supplementary framework). The textbook's line-balancing discussion (p. 4-31) similarly shows that unequal station rates cause idle time and restrict line output. Its heuristic method groups elemental tasks subject to precedence and allowable station cycle time.
+1. Identify constraints using capacity/workload, queues, downtime and output records.
+2. Exploit the bottleneck: reduce setups, avoidable downtime and defects; prepare materials, tools and operators.
+3. Pace other work to its capacity and protect it from starvation with a suitable buffer.
+4. Elevate capacity with shifts, parallel machines, alternate routes, cross-training or economical outsourcing.
+5. Rebalance tasks within precedence/cycle-time limits; improve methods, layout and maintenance.
+6. Reassess, since another resource may become the constraint.
 
-For assembly lines, required cycle time = available production time / required output. If task times total $\sum t_i$, a theoretical minimum number of workstations is $\lceil\sum t_i/CT\rceil$, where $CT$ is cycle time. Actual stations may exceed this minimum because of precedence or indivisible tasks. Line efficiency is $\sum t_i/(N\times CT)\times100\%$.
+This resembles the Theory of Constraints; textbook line balancing groups tasks subject to precedence and cycle time. For an assembly line:
 
-> [!example]- Supplementary practice: A serial line has cutting, drilling and finishing operation times of 2, 4 and 3 minutes/unit respectively. Find the bottleneck and capacity; what happens if a second identical drilling machine is added?
-> Nominal capacities are cutting $60/2=30$, drilling $60/4=15$ and finishing $60/3=20$ units/hour. Drilling is the bottleneck and line capacity is **15 units/hour**.
->
-> Two drilling machines working in parallel provide $2(15)=30$ units/hour. The new capacity is $\min(30,30,20)=20$ units/hour; finishing becomes the new bottleneck. Improvement = $(20-15)/15\times100=33.33\%$, not 100%, because the constraint shifts. Assumptions: one visit to each stage, no downtime, sufficient demand, labour and materials.
+$$CT=\frac{\text{Available production time}}{\text{Required output}},\qquad N_{min}=\left\lceil\frac{\sum t_i}{CT}\right\rceil$$
+
+Actual stations may exceed $N_{min}$ due to precedence or indivisible tasks. Efficiency $=\sum t_i/(N\times CT)\times100\%$.
+
+> [!example]- Supplementary: Serial cutting, drilling, finishing take 2, 4, 3 minutes/unit. Find bottleneck/capacity; effect of second drilling machine?
+> Capacities are 30, 15 and 20 units/hour. Drilling limits output to **15/hour**. A second drill gives 30/hour; new line capacity is $\min(30,30,20)=20$/hour, so finishing becomes the bottleneck. Gain = $(20-15)/15=33.33\%$, not 100%. Assumes no downtime and adequate demand, labour and materials.
 
 ## Related files
 - [[01 - Introduction and Organization Management]]
 - [[02 - CPM and PERT]]
 - [[03 - Materials Management]]
-- [[Industrial Management Syllabus]]
-- [[Industrial Management CA3 Questions and Answers]]
-- [[Industrial Management Question Bank]]
 
 [[04 - Production Planning and Control#Production Planning & Control|Go to top]]

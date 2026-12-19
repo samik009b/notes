@@ -45,7 +45,7 @@ The process is divided into three broad stages: Blast, Create and Refine. A mult
 
 ```mermaid
 %%{init: {'flowchart': {'curve': 'step'}}}%%
-flowchart TD
+flowchart LR
     subgraph B[Blast]
         A1[Identify the product] --> A2[Collect relevant information] --> A3[Define functions]
     end

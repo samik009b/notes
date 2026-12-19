@@ -98,16 +98,3 @@ flowchart TD
     P --> Y
     P --> O["1"]
 ```
-
-## Related files
-- [[02 - Lexical Analysis]]
-- [[03 - Syntax Analysis]]
-- [[04 - Syntax Directed Translation]]
-- [[05 - Type Checking]]
-- [[06 - Runtime Environments]]
-- [[07 - Intermediate Code Generation]]
-- [[08 - Code Optimization]]
-- [[09 - Code Generation]]
-- [[Compiler Design Syllabus]]
-- [[Compiler Design CA3 Questions and Answers]]
-- [[Compiler Design Question Bank]]

@@ -20,20 +20,20 @@ Uninformed Search Algorithms, also called **Blind Search Algorithms**, are searc
 - Can be less efficient because many unnecessary states may be explored before reaching the goal.
 
 ### 2.1.1 Types of Uninformed Search Strategies
-#### <u>1. Breadth First Search</u>
+#### 1. Breadth First Search
 Breadth-First Search is an uninformed search algorithm that explores nodes level by level. It visits all nodes at the current depth before moving to the next depth level and uses a Queue (FIFO) to manage the search process.
 - It explores neighboring cells level by level using a *queue (FIFO)* and avoids revisiting cells with a visited set.
 - When the goal is reached, the function returns the complete path from the start to the goal.
-#### <u>2. Depth First Search</u>
+#### 2. Depth First Search
 Depth-First Search (DFS) is an uninformed search algorithm that explores one path as deeply as possible before backtracking. It uses a Stack (LIFO) to keep track of nodes during the search.
 - It explores one path as deeply as possible using a *stack (LIFO)* and avoids revisiting cells with a visited set.
 - When the goal is reached, the function returns the path from the start to the goal.
-#### <u>3. Depth Limited Search</u>
+#### 3. Depth Limited Search
 Depth Limited Search (DLS) is a variation of Depth-First Search (DFS) that restricts the search to a predefined depth limit. This helps prevent infinite exploration in large or infinite search spaces.
 - It explores nodes in a depth-first manner and stops when the depth limit is reached.
 - A visited set prevents revisiting cells during the search.
 - If the goal is found, the function returns the path; otherwise, it returns None.
-#### <u>4. Bi-directional Search</u>
+#### 4. Bi-directional Search
 Bidirectional Search is a search technique that explores a problem from both the initial state and the goal state simultaneously.
 - **Dual Direction:** Runs two searches that expand toward each other instead of searching entirely from
 one direction.
@@ -48,6 +48,17 @@ meet.
 > -  **Frontier Expansion:** Both searches expand their nodes level by level.
 > - **Intersection Check:** After each expansion, the algorithm checks whether the two searches have reached a common node.
 > - **Path Construction:** When they meet, the paths from the start and goal are combined to form the final path.
+
+#### Uniform Cost Search
+**Uniform Cost Search (UCS)** is an uninformed search algorithm that expands the node with the **lowest cumulative path cost** from the starting node.
+
+- Uses a priority queue.
+- Selects nodes based on \(g(n)\), the actual path cost.
+- Does not use heuristics.
+- **Complete:** Yes, if step costs have a positive lower bound and branching is finite.
+- **Optimal:** Yes, under standard cost conditions.
+
+**BFS vs UCS:** BFS prioritises the shallowest node, whereas UCS prioritises the cheapest path.
 
 ### 2.1.2 Comparison of Uniform Search Strategies
 
@@ -414,6 +425,23 @@ Each iteration searches deeper and potentially produces a better decision.
 **Disadvantage**
 Previously explored nodes are visited again in subsequent iterations, introducing computational overhead.
 
+## 2.4 Comparison of Searching Algorithms on Their Completeness
+| Search Algorithm         | Complete?   | Condition                                    |
+| ------------------------ | ----------- | -------------------------------------------- |
+| BFS                      | Yes         | Finite branching factor                      |
+| DFS                      | No          | May follow an infinite path                  |
+| DLS                      | Conditional | Depth limit ≥ goal depth                     |
+| Bidirectional Search     | Yes         | BFS in both directions, valid reverse search |
+| Uniform Cost Search      | Yes         | Step costs bounded above zero                |
+| Iterative Deepening      | Yes         | Finite branching factor                      |
+| Greedy Best-First Search | No          | May follow misleading heuristics             |
+| A* Search                | Yes         | Standard heuristic and cost conditions       |
+| Hill Climbing            | No          | May get stuck at local optima                |
+| Simulated Annealing      | Conditional | Suitable cooling schedule and unlimited time |
+| Local Beam Search        | No          | May discard promising states                 |
+| Genetic Algorithm        | No          | No guaranteed solution                       |
+
+---
 ## Related files
 - [[03 - Knowledge and Reasoning]] 
 - [[04 - Predicate Logic and Probabilistic Reasoning]]

@@ -140,21 +140,21 @@
 ## Unit 5 – Value Analysis & Cost Control
 
 ### Value Analysis (VA)
-- [ ] Definition
-- [ ] Terms Used
-- [ ] Process
-- [ ] Importance
-- [ ] VA Flow Diagram
-- [ ] DARSIRI Method
+- [x] Definition
+- [x] Terms Used
+- [x] Process
+- [x] Importance
+- [x] VA Flow Diagram
+- [x] DARSIRI Method
 - [ ] VA Case Studies
 
 ### Waste Management
 - [ ] Types of Waste
-- [ ] Sources of Waste
-- [ ] Waste Reduction Methods
+- [x] Sources of Waste
+- [x] Waste Reduction Methods
 
 ### Cost Control
-- [ ] Methods
+- [x] Methods
 - [ ] Important Guidelines
 
 ## Unit 6 – Recent Trends in Industrial Management
